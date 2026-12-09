@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', system-ui, sans-serif; }
+
+.hero-bg { background: linear-gradient(180deg, #c7b8ff 0%, #eef0ff 45%, #ffffff 100%); }
+.grad-text { background: linear-gradient(90deg, #6366f1, #ec4899); -webkit-background-clip: text; color: transparent; }
+.cursor::after { content: '|'; animation: blink 1s infinite; color: #6366f1; }
+
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.reveal { animation: fadeUp .7s ease both; }
